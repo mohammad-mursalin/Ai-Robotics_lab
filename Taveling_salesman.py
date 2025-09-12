@@ -22,3 +22,5 @@ graph = [
 path, cost = tsp(graph)
 print("Optimal Path:", [p+1 for p in path])  # +1 to make it 1-indexed
 print("Minimum Cost:", cost)
+for i in range(len(path)-1):
+    print(f"From city {path[i]+1} to city {path[i+1]+1} with cost {graph[path[i]][path[i+1]]}")
